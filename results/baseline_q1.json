@@ -1,0 +1,34 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {}
+    },
+    "metrics": {
+        "data_received": {
+            "count": 0,
+            "rate": 0
+        },
+        "iteration_duration": {
+            "p(95)": 11.945178799999997,
+            "avg": 3.5429074,
+            "med": 0.75482,
+            "min": 0.711687,
+            "max": 14.731344,
+            "p(90)": 9.159013600000002
+        },
+        "iterations": {
+            "count": 5,
+            "rate": 67.8793852832008
+        },
+        "data_sent": {
+            "count": 0,
+            "rate": 0
+        }
+    },
+    "setup_data": {
+        "userId": "MDM2MmI3YzAtYTg4ZS1hMjBlLWFiYzgtMzFkOWZkYzlmYWJl"
+    }
+}

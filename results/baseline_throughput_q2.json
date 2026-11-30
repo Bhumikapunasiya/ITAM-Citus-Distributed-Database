@@ -1,0 +1,56 @@
+{
+    "root_group": {
+        "groups": {},
+        "checks": {},
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "metrics": {
+        "iterations": {
+            "count": 2908,
+            "rate": 290.04712719534905
+        },
+        "vus": {
+            "min": 5,
+            "max": 5,
+            "value": 5
+        },
+        "vus_max": {
+            "value": 5,
+            "min": 5,
+            "max": 5
+        },
+        "data_sent": {
+            "rate": 0,
+            "count": 0
+        },
+        "data_received": {
+            "rate": 0,
+            "count": 0
+        },
+        "sql_latency_ms": {
+            "p(95)": 25,
+            "avg": 17.123108665749655,
+            "med": 16,
+            "min": 8,
+            "max": 54,
+            "p(90)": 23
+        },
+        "sql_operations": {
+            "rate": 290.04712719534905,
+            "count": 2908
+        },
+        "iteration_duration": {
+            "min": 7.713102,
+            "max": 53.672161,
+            "p(90)": 22.925515400000002,
+            "p(95)": 25.313819000000002,
+            "avg": 17.18551990577716,
+            "med": 16.3391705
+        }
+    },
+    "setup_data": {
+        "userId": "0362b7c0-a88e-a20e-abc8-31d9fdc9fabe"
+    }
+}

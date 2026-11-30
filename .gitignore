@@ -1,0 +1,28 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+node_modules/
+frontend/dist/
+
+# Generated dataset
+/data/
+
+# Benchmark executable
+/k6
+
+# Backup files
+*.bak
+*.log
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Duplicate configuration
+/docker-compose.ym1
+/docker-compose.yml

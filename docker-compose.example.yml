@@ -1,0 +1,74 @@
+services:
+
+  coordinator:
+    image: citusdata/citus:13.0
+    container_name: itam-coordinator
+    hostname: coordinator
+    ports:
+      - "127.0.0.1:5433:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set password in .env}
+      POSTGRES_DB: itam_db
+      POSTGRES_HOST_AUTH_METHOD: trust
+    shm_size: 128mb
+    command:
+      - postgres
+      - -c
+      - shared_buffers=64MB
+      - -c
+      - work_mem=4MB
+      - -c
+      - max_connections=50
+    volumes:
+      - coordinator_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  worker1:
+    image: citusdata/citus:13.0
+    container_name: itam-worker1
+    hostname: worker1
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set password in .env}
+      POSTGRES_DB: itam_db
+      POSTGRES_HOST_AUTH_METHOD: trust
+    shm_size: 128mb
+    command:
+      - postgres
+      - -c
+      - shared_buffers=64MB
+      - -c
+      - work_mem=4MB
+      - -c
+      - max_connections=50
+    volumes:
+      - worker1_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  worker2:
+    image: citusdata/citus:13.0
+    container_name: itam-worker2
+    hostname: worker2
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set password in .env}
+      POSTGRES_DB: itam_db
+      POSTGRES_HOST_AUTH_METHOD: trust
+    shm_size: 128mb
+    command:
+      - postgres
+      - -c
+      - shared_buffers=64MB
+      - -c
+      - work_mem=4MB
+      - -c
+      - max_connections=50
+    volumes:
+      - worker2_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  coordinator_data:
+  worker1_data:
+  worker2_data:
